@@ -1,0 +1,2 @@
+split,n,defaults,roc_auc,pr_auc_average_precision,precision,recall,f1,ks,gini,brier,threshold
+held_out_borrowers,300,26,0.74705221785514,0.41291030549822,0.18055555555556,0.5,0.26530612244898,0.39416058394161,0.49410443571028,0.065848288795952,0.1

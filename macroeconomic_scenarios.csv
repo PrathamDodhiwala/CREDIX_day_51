@@ -1,0 +1,4 @@
+scenario,weight,pd_odds_multiplier,lgd_add
+base,0.6,1,0
+upside,0.2,0.7,-0.04
+downside,0.2,1.65,0.08
